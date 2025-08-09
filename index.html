@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drop Down</title>
+</head>
+<body>
+    <p>Select Day:</p>
+    <select>
+        <option>--Select Date--</option>
+        <script>
+            for(a=1; a<=31; a++){
+                if(a < 10){
+                    document.write("<option>0" + a + "</option>")
+                }
+                else{
+                    document.write("<option>" + a + "</option>")
+                }
+            }
+        </script>
+    </select>
+    <select>
+        <option>--Select Month--</option>
+        <script>
+            for(a=1; a<=12; a++){
+                if(a < 0){
+                    document.write("<option>0"+a+"</option>")
+                }
+                else{
+                    document.write("<option>"+a+"</option>")
+                }
+            }
+        </script>
+    </select>
+    <select>
+        <option>--Select Year--</option>
+        <script>
+            for(a=2025; a>=1990; a--){
+                document.write("<option>"+a+"</option>")
+            }
+        </script>
+    </select>
+</body>
+</html>
